@@ -1,0 +1,2 @@
+alert_id,timestamp,asset,event,severity,source
+AL-X01,2026-12-01T15:00:00Z,WS-X,Test invalid severity,urgent,edr

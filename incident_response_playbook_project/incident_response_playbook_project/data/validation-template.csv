@@ -1,0 +1,4 @@
+test_id,scenario,input / condition,expected result,observed result,evidence
+TC-01,Normal case,24 valid records with all six fields,PASS: all records accepted; 24 alerts counted,PASS: 24 records loaded; required fields present,Generated run: python src/analyze_alerts.py
+TC-02,Empty input,CSV contains headers only and zero data rows,PASS: report zero records; no crash; show informative message,PASS: zero records detected and reported,Generated run: python src/analyze_alerts.py --input tests/empty-input.csv
+TC-03,Constraint violation,One row has severity='urgent' (not an allowed value),FAIL validation: reject invalid severity and identify row,PASS: invalid severity flagged at row 2,Generated run: python src/analyze_alerts.py --input tests/invalid-input.csv

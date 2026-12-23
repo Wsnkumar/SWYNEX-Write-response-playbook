@@ -1,0 +1,7 @@
+field,type / format,meaning,validation / units
+alert_id,string,Unique alert identifier,Required; non-empty; unique
+timestamp,ISO 8601 UTC string,Time alert was recorded,Required; YYYY-MM-DDTHH:MM:SSZ
+asset,string,Affected or reporting asset identifier,Required; non-empty
+event,string,Short event description,Required; non-empty
+severity,enum string,Alert priority,"Required; one of low, medium, high, critical"
+source,string,Originating security control or log category,Required; non-empty

@@ -1,0 +1,25 @@
+alert_id,timestamp,asset,event,severity,source
+AL-001,2026-12-01T08:12:00Z,WS-014,Multiple failed logins,medium,identity
+AL-002,2026-12-01T08:18:00Z,SRV-02,Unusual outbound traffic,high,network
+AL-003,2026-12-01T08:25:00Z,WS-021,Endpoint malware alert,critical,edr
+AL-004,2026-12-01T08:41:00Z,MAIL-01,Suspicious email attachment,high,email
+AL-005,2026-12-01T09:03:00Z,WS-008,USB device connected,low,endpoint
+AL-006,2026-12-01T09:17:00Z,SRV-04,Privilege change detected,medium,identity
+AL-007,2026-12-01T09:32:00Z,WS-014,Login from new location,medium,identity
+AL-008,2026-12-01T09:48:00Z,DB-01,Unusual database query volume,high,database
+AL-009,2026-12-01T10:05:00Z,WS-033,Potential ransomware behavior,critical,edr
+AL-010,2026-12-01T10:21:00Z,VPN-01,Repeated VPN authentication failures,medium,network
+AL-011,2026-12-01T10:44:00Z,SRV-02,Outbound connection to rare domain,high,network
+AL-012,2026-12-01T11:02:00Z,WS-005,Antivirus definition outdated,low,edr
+AL-013,2026-12-01T11:19:00Z,MAIL-01,Mailbox forwarding rule created,high,email
+AL-014,2026-12-01T11:37:00Z,WS-021,Suspicious process execution,critical,edr
+AL-015,2026-12-01T11:55:00Z,SRV-04,Unexpected admin account use,high,identity
+AL-016,2026-12-01T12:13:00Z,WS-018,Repeated account lockouts,medium,identity
+AL-017,2026-12-01T12:29:00Z,DB-01,Database access outside baseline,medium,database
+AL-018,2026-12-01T12:46:00Z,WS-033,Security control disabled,critical,edr
+AL-019,2026-12-01T13:04:00Z,WEB-01,Web application error spike,low,application
+AL-020,2026-12-01T13:22:00Z,VPN-01,Unusual VPN session duration,medium,network
+AL-021,2026-12-01T13:40:00Z,WS-008,Potential data staging activity,high,edr
+AL-022,2026-12-01T13:57:00Z,MAIL-02,Phishing link reported,medium,email
+AL-023,2026-12-01T14:15:00Z,SRV-02,Unexpected service creation,high,endpoint
+AL-024,2026-12-01T14:33:00Z,WS-005,Policy-compliant software install,low,endpoint
